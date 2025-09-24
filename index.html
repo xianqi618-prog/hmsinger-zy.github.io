@@ -74,16 +74,9 @@
             width: 100%;
             min-width: 300px;
         }
-        img {
-            max-width: 100%; /* 调整图片宽度 */
-            height: auto;
-            border-radius: 8px;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-            margin: 10px 0; /* 图片上下间距 */
-        }
         .figure-row {
             display: flex; /* 使用flex布局 */
-            align-items: center; /* 垂直居中 */
+            align-items: flex-start; /* 顶部对齐 */
             justify-content: space-between; /* 图片之间等间距 */
             margin: 20px 0;
             flex-wrap: wrap; /* 如果屏幕太小，图片会换行 */
@@ -92,6 +85,18 @@
             flex: 1; /* 每张图片占等宽 */
             margin: 0 10px; /* 图片之间的间距 */
             text-align: center; /* 文字居中对齐 */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            height: 100%; /* 确保所有容器高度一致 */
+        }
+        .figure img {
+            width: 100%;
+            height: 300px; /* 固定高度 */
+            object-fit: contain; /* 保持比例，完整显示图片 */
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            margin: 10px 0;
         }
         .caption {
             text-align: center;
@@ -133,15 +138,15 @@
         </p>
         <div class="figure-row">
             <div class="figure">
-                <img src="./1.svg" alt="黄梅戏数据集制作流程" style="width: 100%; height: auto;">
+                <img src="./1.svg" alt="黄梅戏数据集制作流程" style="width: 100%;">
                 <div class="caption">(a) 黄梅戏数据集制作流程</div>
             </div>
             <div class="figure">
-                <img src="./2.svg" alt="EMOWave整体模型框架" style="width: 100%; height: auto;">
+                <img src="./2.svg" alt="EMOWave整体模型框架" style="width: 100%;">
                 <div class="caption">(b) EMOWave整体模型框架</div>
             </div>
             <div class="figure">
-                <img src="./3.svg" alt="HMSinger整体模型框架" style="width: 100%; height: auto;">
+                <img src="./3.svg" alt="HMSinger整体模型框架" style="width: 100%;">
                 <div class="caption">(c) HMSinger整体模型框架</div>
             </div>
         </div>
@@ -286,7 +291,7 @@
                     </tr>
                 </tbody>
             </table>
-            <div class="sample-text">示例四：谁料皇榜中状元</div>
+            <div class="sample-text">示例四：李家母闻凶讯气极败坏骂一声王桂英做事不该你在娘家不习正派带奸夫杀我儿所为何来</div>
             <table class="audio-table">
                 <thead>
                     <tr>
@@ -326,6 +331,144 @@
                         <td>
                             <audio controls>
                                 <source src="./n5.wav" type="audio/wav">
+                                您的浏览器不支持音频元素。
+                            </audio>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <div class="sample-text">示例五：我本当回家去怕店姐不允</div>
+            <table class="audio-table">
+                <thead>
+                    <tr>
+                        <th>Recording</th>
+                        <th>FFTSinger</th>
+                        <th>DIFFSinger</th>
+                        <th>VISInger2</th>
+                        <th>HMSinger</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <audio controls>
+                                <source src="./n11.wav" type="audio/wav">
+                                您的浏览器不支持音频元素。
+                            </audio>
+                        </td>
+                        <td>
+                            <audio controls>
+                                <source src="./n22.wav" type="audio/wav">
+                                您的浏览器不支持音频元素。
+                            </audio>
+                        </td>
+                        <td>
+                            <audio controls>
+                                <source src="./n33.wav" type="audio/wav">
+                                您的浏览器不支持音频元素。
+                            </audio>
+                        </td>
+                        <td>
+                            <audio controls>
+                                <source src="./n44.wav" type="audio/wav">
+                                您的浏览器不支持音频元素。
+                            </audio>
+                        </td>
+                        <td>
+                            <audio controls>
+                                <source src="./n55.wav" type="audio/wav">
+                                您的浏览器不支持音频元素。
+                            </audio>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <div class="sample-text">示例六：无依无靠无牵无挂无着无落无忧无烦无喜无悲无梦无醒无日无月无生无死</div>
+            <table class="audio-table">
+                <thead>
+                    <tr>
+                        <th>Recording</th>
+                        <th>FFTSinger</th>
+                        <th>DIFFSinger</th>
+                        <th>VISInger2</th>
+                        <th>HMSinger</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <audio controls>
+                                <source src="./n111.wav" type="audio/wav">
+                                您的浏览器不支持音频元素。
+                            </audio>
+                        </td>
+                        <td>
+                            <audio controls>
+                                <source src="./n222.wav" type="audio/wav">
+                                您的浏览器不支持音频元素。
+                            </audio>
+                        </td>
+                        <td>
+                            <audio controls>
+                                <source src="./n333.wav" type="audio/wav">
+                                您的浏览器不支持音频元素。
+                            </audio>
+                        </td>
+                        <td>
+                            <audio controls>
+                                <source src="./n444.wav" type="audio/wav">
+                                您的浏览器不支持音频元素。
+                            </audio>
+                        </td>
+                        <td>
+                            <audio controls>
+                                <source src="./n555.wav" type="audio/wav">
+                                您的浏览器不支持音频元素。
+                            </audio>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <div class="sample-text">示例七：我骑在驴背乐悠悠哇乐呀嘛乐悠悠喂</div>
+            <table class="audio-table">
+                <thead>
+                    <tr>
+                        <th>Recording</th>
+                        <th>FFTSinger</th>
+                        <th>DIFFSinger</th>
+                        <th>VISInger2</th>
+                        <th>HMSinger</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <audio controls>
+                                <source src="./n1111.wav" type="audio/wav">
+                                您的浏览器不支持音频元素。
+                            </audio>
+                        </td>
+                        <td>
+                            <audio controls>
+                                <source src="./n2222.wav" type="audio/wav">
+                                您的浏览器不支持音频元素。
+                            </audio>
+                        </td>
+                        <td>
+                            <audio controls>
+                                <source src="./n3333.wav" type="audio/wav">
+                                您的浏览器不支持音频元素。
+                            </audio>
+                        </td>
+                        <td>
+                            <audio controls>
+                                <source src="./n4444.wav" type="audio/wav">
+                                您的浏览器不支持音频元素。
+                            </audio>
+                        </td>
+                        <td>
+                            <audio controls>
+                                <source src="./n5555.wav" type="audio/wav">
                                 您的浏览器不支持音频元素。
                             </audio>
                         </td>
